@@ -19,7 +19,7 @@ const App = () => {
       <div className="container">
         <Title subTitle='Our Program' title='What We Offer'/>
          <Programs setPlayState={setPlayState}/> 
-         <About setPlayeState={setPlayState}/>
+         <About setPlayState={setPlayState}/>
          <Title subTitle='Gallery' title='Campus Photos'/>
          <Campus/>
          <Title subTitle='TESTIMONIALS' title='What  students Says'/>
@@ -28,7 +28,7 @@ const App = () => {
          <Contact/>
          <Footer/>
       </div>
-      <VideoPlayer playState={playState} setPlayeState={setPlayState}/>
+      {playState && <VideoPlayer playState={playState} setPlayState={setPlayState}/>}
     </div>
   )
 }
